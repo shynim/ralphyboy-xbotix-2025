@@ -2,6 +2,8 @@
 
 Firmware for an autonomous robot built for the XbotiX 2025 robotics competition. It runs five tasks in sequence on an Arduino Mega 2560, using a gripper arm, a ball feeder, two colour sensors and an on-board menu.
 
+<img src="docs/robot.jpg" alt="The robot from above, showing its gripper and rotating ball feeder" width="480">
+
 ## Tasks
 
 | Task | What the robot does |
